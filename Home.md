@@ -1,0 +1,9 @@
+Welcome to the YuvaParichay wiki!
+**Yuvap0 ** : Dt 15-12-2018
+ cons 👎 : (1) Menu - Only one menu item is active. 
+(2) Sqlite DB is not supported in production website?
+Pros : (1) Login supported by system?
+**Yuvap1 ** : Dt 15-12-2018
+ cons 👎 : (1) All Menu items are active, but centered at one pt. 
+(2) Sqlite DB is not supported in production website.
+Pros : (1) Login supported by system.
