@@ -2,12 +2,13 @@
 ># Steps to follow by Event Admin
 
 * Visit website About Page and find Email, Mobile number (voice) and  Mobile number (Whatsapp).
-* Send request through above communication ways.
+* Send request through above communication ways to register.
 > Please write following details of Parichay-Mela Event
 > * Name of president.
-> * Name of organisation conducting Event.
+> * Name of organization conducting Event.
 > * Date and Place.
 > * Requested to Please attach Scan copy of Aadhaar Card.
+> * Scan copy of any printed leaflet as a proof of Event may be sent.
 > * Mobile number of a concerned person who is conversant with mobile or computer application operations.
 * You will be given 
 1. user-id and password for  Admin (Please take down in diary and do not disclose it) 
