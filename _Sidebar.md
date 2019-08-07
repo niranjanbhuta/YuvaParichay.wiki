@@ -2,4 +2,4 @@
 
 * [[ History |Home]] 
 * [[ Developer |Developer]] 
-* Event Organisor
+* Event Admin Help
