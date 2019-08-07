@@ -1,3 +1,4 @@
+>##  This application can be run by mobile without requiring any laptop/desktop computer.
 ># Steps to follow by Event Admin
 
 * Visit website About Page and find Email, Mobile number (voice) and  Mobile number (Whatsapp).
@@ -7,7 +8,10 @@
 > * Name of organisation conducting Event.
 > * Date and Place.
 > * Requested to Please attach Scan copy of Aadhaar Card.
+> * Mobile number of a concerned person who is conversant with mobile or computer application operations.
 * You will be given user-id and password.
+> Following steps can be done on any day but before the mela-event starts.
+It requires only a dozen of minutes.
 * Login to the website with this credential.
 
 ***
