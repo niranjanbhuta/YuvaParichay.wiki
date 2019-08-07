@@ -29,7 +29,7 @@ It requires only a dozen of minutes.
 > Now admin can relax until the end of introduction session. 
 > Admin decides to give some time (say half an hour) to candidates to open application and fill their choices. Though candidates could fill their choices at any time after receiving common password. After this time admin login to application with his password, click admin menu, click "Declare Result". Announce accordingly from stage.
 > A candidate can now see results: 
-1. Who wants to meet me
-2. With whom my choice match.
+> 1. Who wants to meet me
+> 2. With whom my choice match.
 
  
