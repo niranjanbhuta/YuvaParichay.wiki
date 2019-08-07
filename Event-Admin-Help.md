@@ -1,0 +1,13 @@
+># Steps to follow by Event Admin
+
+* Visit website About Page and find Email, Mobile number (voice) and  Mobile number (Whatsapp).
+* Send request through above communication ways.
+* You will be given user-id and password.
+* Login to the website with this credential.
+
+***
+> Note: For Reg-number of candidates, only numeric value is allowed. Data entry for both male and female candidates are separate.
+> While dealing with Reg-number of candidates, always ignore prefix like M/F etc. For example M45 shall be 45.
+
+* open the >Admin link of menu
+* Open the >Fill Reg.-number link to populate 
