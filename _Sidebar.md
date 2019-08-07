@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/)
 
-[[my internal link|internal-ref]] 
+[[my internal link|_Developer]] 
 > History
 * Developer 
 * Even Organisor
