@@ -9,7 +9,10 @@
 > * Date and Place.
 > * Requested to Please attach Scan copy of Aadhaar Card.
 > * Mobile number of a concerned person who is conversant with mobile or computer application operations.
-* You will be given user-id and password.
+* You will be given 
+1. user-id and password for  Admin (Please take down in diary and do not disclose it) 
+2. General common password for all user (Please take down in diary and must disclose at the start time of mela, may be while distributing kit)
+> This common password will be required by candidates to first time enter their own data and choices.They will have to there enter their own password, that will be used to second time open application to edit their data and view result.
 > Following steps can be done on any day but before the mela-event starts.
 It requires only a dozen of minutes.
 * Login to the website with this credential.
