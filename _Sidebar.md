@@ -1,8 +1,5 @@
 ### Index
 
-[GitHub](https://github.com/)
-
-
-> [[ History |Home]] 
+* [[ History |Home]] 
 * [[ Developer |Developer]] 
 * Event Organisor
