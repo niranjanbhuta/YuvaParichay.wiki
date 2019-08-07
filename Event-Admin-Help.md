@@ -2,6 +2,11 @@
 
 * Visit website About Page and find Email, Mobile number (voice) and  Mobile number (Whatsapp).
 * Send request through above communication ways.
+> Please write following details of Parichay-Mela Event
+> * Name of president.
+> * Name of organisation conducting Event.
+> * Date and Place.
+> * Requested to Please attach Scan copy of Aadhaar Card.
 * You will be given user-id and password.
 * Login to the website with this credential.
 
@@ -10,4 +15,6 @@
 > While dealing with Reg-number of candidates, always ignore prefix like M/F etc. For example M45 shall be 45.
 
 * open the >Admin link of menu
-* Open the >Fill Reg.-number link to populate 
+* Open the >Fill Reg.-number link to populate. 
+> For both male and female candidates separately, Enter start-number (usually 1) and end-number (usually total candidates + provision for expected late entries)
+>  
