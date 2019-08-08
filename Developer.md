@@ -1,8 +1,8 @@
-##   Errors:
+## Errors:
 
 *
 * 
-* Suggestions:
+## Suggestions:
 *  Screen design shall be dash board also.
 * Convert from mysql to sqlserver
 > CREATE TABLE Girl 
