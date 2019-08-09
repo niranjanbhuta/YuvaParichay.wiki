@@ -16,4 +16,12 @@
   )
 ;
 
-* Publish User/Admin Reviews
+* Publish User/Admin Reviews to inform new clients
+
+## Confusion:
+
+* Shall admin stop further editing by user while declaring results
+* Shall result be 
+1. One time entering into user profile
+2. Live by crating and exec sql query.
+
