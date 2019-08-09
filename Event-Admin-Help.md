@@ -24,7 +24,7 @@ It requires only a dozen of minutes.
 
 * open the >Admin link of menu
 * Open the >Fill Reg.-number link to populate. 
-> For both male and female candidates separately, Enter start-number (usually 1) and end-number (usually total candidates + provision for expected late entries)
+> For both male and female candidates separately, Enter start-number (usually 1) and end-number (usually total candidates + provision for expected late entries). If late entries are even more then provision, you can add by clicking 'create new ' button of index (list) page. 
 ***
 > Now admin can relax until the end of introduction session. 
 > Admin decides to give some time (say half an hour) to candidates to open application and fill their choices. Though candidates could fill their choices at any time after receiving common password. After this time admin login to application with his password, click admin menu, click "Declare Result". Announce accordingly from stage.
