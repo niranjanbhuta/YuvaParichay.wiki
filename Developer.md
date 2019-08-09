@@ -1,3 +1,7 @@
+## Road Map
+*
+## Time line
+*
 ## Errors:
 
 *
@@ -14,9 +18,7 @@
   EditLock bit NOT NULL DEFAULT '0',
   Password nvarchar(16) ,
   PRIMARY KEY (GirlID)
-  )
-;
-
+  );
 * Publish User/Admin Reviews to inform new clients
 ***
 ## Confusion:
