@@ -27,5 +27,4 @@
 ***
 ## ****Danger****:
 * For boy/girl index page shows all data with option of 'create/edit/del'. It must not be available to Candidates.
-
 Though it should be available to admin, but without delete option.
