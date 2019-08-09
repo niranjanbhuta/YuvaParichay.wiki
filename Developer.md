@@ -22,8 +22,8 @@
 * Publish User/Admin Reviews to inform new clients
 ***
 ## Confusion:
-* Shall admin stop further editing by user while declaring results
-* Shall result be (1) One time entering into user profile. OR (2) Live by creating and exec sql query.
+* Shall admin stop further editing by user while declaring results ?
+* Shall result be (1) One time entering into user profile. OR (2) Live by creating and exec sql query ?
 ***
 ## ****Danger****:
 * For boy/girl index page shows all data with option of 'create/edit/del'. It must not be available to Candidates.
