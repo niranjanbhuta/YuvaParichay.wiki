@@ -1,6 +1,6 @@
 ## Road Map
 *
-## Time line
+## Time line (As conceived by client)
 *
 ## Errors:
 
